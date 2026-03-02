@@ -1,0 +1,1 @@
+ C:\\Users\\ADZ\\Desktop\\MOVIE\ APP\\movie_app\\build\\62db9f20b10c39e1437d813e62b48854\\dart_build_result.json:  A:\\flutter\\bin\\cache\\dart-sdk\\version C:\\Users\\ADZ\\Desktop\\MOVIE\ APP\\movie_app\\.dart_tool\\package_config.json C:\\Users\\ADZ\\Desktop\\MOVIE\ APP\\movie_app\\pubspec.yaml c:\\users\\adz\\desktop\\movie\ app\\movie_app\\.dart_tool\\package_config.json
